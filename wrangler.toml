@@ -1,0 +1,17 @@
+name = "doctor-clinic-api"
+main = "src/index.ts"
+compatibility_date = "2024-06-20"
+compatibility_flags = ["nodejs_compat"]
+account_id = "e41e39982d7252ceecbb1d3b95c1bc09"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "clinic-db"
+database_id = "ee623cfa-fbd6-4bab-a596-4069d89922d3"
+
+[vars]
+JWT_SECRET = "your-secret-key-change-in-production"
+CORS_ORIGIN = "*"
+
+[dev]
+port = 8787
